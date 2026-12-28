@@ -1,0 +1,26 @@
+# Ze Épaviste IDF — journal du projet
+
+## Contexte
+- Landing page d'un 2e nom commercial (épaviste, enlèvement gratuit + rachat, Île-de-France), demandée par Miro le 28/12/2026.
+- Doit être différente de lepaviste-idf.fr : autres photos, autre disposition, autre numéro.
+- Direction visuelle : noir + jaune sécurité (#ffc400), typo Archivo (titres) + Inter (texte), angles quasi droits.
+
+## Fichiers
+- index.html : la landing. style.css : styles (nommage Client-First). script.js : défilant, apparitions, formulaire, suivi des clics.
+- mentions-legales.html : modèle, infos entreprise à compléter.
+
+## À compléter avant de lancer des pubs
+- Numéro FICTIF partout : « 01 00 00 00 00 » / « tel:+33100000000 » ; WhatsApp fictif « 33600000000 » (index.html + script.js).
+- Adresse e-mail du formulaire : variable EMAIL dans script.js (vide = le formulaire invite à appeler).
+- Raison sociale, RCS/SIRET, adresse : pied de page + mentions légales.
+- Balise Google Ads / Meta Pixel : emplacements commentés dans le <head>.
+- Promesses à valider avec l'entreprise : gratuit, 7j/7, rachat, interventions en sous-sol.
+
+## Photos (Unsplash, licence gratuite, chargées depuis images.unsplash.com)
+- Hero : photo-1730514785075-b065c757b653 (dépanneuse avec voiture sur plateau)
+- Cartes : 1562225517-1176a7751893 (voiture sale en parking), 1686966933735-305bd8fe0a77 (voiture chargée sur plateau), 1759343824651-123efde3531e (voiture abandonnée), 1660029760902-5600a558c4eb (vieil utilitaire)
+- Rachat : 1738101996177-13110d20a973 (dépanneuse jaune + chauffeur)
+- Idéalement : les télécharger dans /images pour ne plus dépendre d'Unsplash.
+
+## Journal
+- 28/12 : création du site (v1).
