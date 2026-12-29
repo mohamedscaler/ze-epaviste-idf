@@ -12,7 +12,7 @@
 ## À compléter avant de lancer des pubs
 - Numéro FICTIF partout : « 01 00 00 00 00 » / « tel:+33100000000 » ; WhatsApp fictif « 33600000000 » (index.html + script.js).
 - Adresse e-mail du formulaire : variable EMAIL dans script.js (vide = le formulaire invite à appeler).
-- Raison sociale, RCS/SIRET, adresse : pied de page + mentions légales.
+- Raison sociale : FAIT (AUTO AND CO). E-mail de contact des mentions légales : à compléter.
 - Balise Google Ads / Meta Pixel : emplacements commentés dans le <head>.
 - Promesses à valider avec l'entreprise : gratuit, 7j/7, rachat, interventions en sous-sol.
 
@@ -29,3 +29,6 @@
 - 29/12 : logo SVG (emblème dépanneuse sur carré jaune + « ZE ÉPAVISTE / ÎLE-DE-FRANCE ») dans le menu et le pied de page ; favicon.svg = emblème seul.
 - 29/12 : logo v2 inspiré de la structure du logo epavisteidf-pro.fr (pastille ronde + nom en italique gras + suffixe coloré), à nos couleurs : pastille jaune, « Ze Épaviste » blanc + « IDF » jaune.
 - 29/12 : bandeau défilant jaune retiré (demande Miro).
+- 29/12 : même société que L'Epaviste IDF (confirmé par Miro) → logo Centre VHU agréé + n° PR9100012D dans le hero, pied de page et mentions légales remplis (AUTO AND CO, RCS Créteil 989 480 546, 2 rue Demanieux 94600 Choisy-le-Roi).
+- 29/12 : hero refait en 2 colonnes alignées comme la 1re landing (texte + badge VHU + points clés à gauche, carte formulaire verticale à droite, bord droit aligné sur le menu).
+- Rappel : 2 marques de la même société sur les mêmes mots-clés Google Ads = risque « avantage injuste ».

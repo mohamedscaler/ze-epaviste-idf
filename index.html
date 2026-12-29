@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <!-- GOOGLE ADS : coller ici la balise gtag du compte de Ze Épaviste IDF (à créer) -->
   <!-- META PIXEL : à coller ici au lancement des pubs Meta -->
 </head>
@@ -68,6 +68,7 @@
     <section class="section_hero">
       <div class="hero_bg"><img src="https://images.unsplash.com/photo-1730514785075-b065c757b653?auto=format&fit=crop&w=2000&q=70" alt="" fetchpriority="high"></div>
       <div class="padding-global"><div class="container-large hero_inner">
+        <div class="hero_content">
         <span class="eyebrow">Épaviste en Île-de-France</span>
         <h1 class="hero_title">Votre épave part. <span class="text-color-yellow">Gratuitement.</span></h1>
         <p class="hero_text">Voiture en panne, accidentée ou oubliée au fond d'un parking : on vient la chercher, on s'occupe de tout, et vous récupérez votre place.</p>
@@ -75,15 +76,23 @@
           <a href="tel:+33100000000" class="button is-large"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Appeler maintenant</a>
           <a href="https://wa.me/33600000000" target="_blank" rel="noopener" class="button is-line is-large"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Photo sur WhatsApp</a>
         </div>
+        <!-- Agrément : même société que L'Epaviste IDF (AUTO AND CO) -->
+        <div class="hero_vhu"><img src="images/centre-vhu-agree.png" alt="Logo Centre VHU agréé" width="975" height="520"><span><strong>Centre VHU agréé</strong><br>Agrément n° PR9100012D</span></div>
+        <ul class="hero_checks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>0 € de frais</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Tous véhicules</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>7 jours sur 7</li>
+        </ul>
+        </div>
 
-        <!-- Formulaire en ligne (envoi configuré dans script.js) -->
+        <!-- Carte formulaire (envoi configuré dans script.js) -->
         <form class="quickform_component" id="demande" data-mail-form novalidate>
-          <p class="quickform_title">Rappel gratuit<small>On vous rappelle rapidement.</small></p>
+          <p class="quickform_title">Rappel gratuit<small>Laissez votre numéro, on vous rappelle rapidement.</small></p>
           <div class="form_field"><label for="f-tel">Téléphone</label><input class="form_input" id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78" required data-label="Téléphone"><span class="form_error" data-error-for="tel"></span></div>
           <div class="form_field"><label for="f-type">Demande</label><select class="form_input" id="f-type" name="demande" data-label="Type de demande"><option>Enlèvement gratuit</option><option>Rachat du véhicule</option><option>Je ne sais pas encore</option></select></div>
           <div class="form_field"><label for="f-cp">Code postal</label><input class="form_input" id="f-cp" name="cp" inputmode="numeric" autocomplete="postal-code" placeholder="Ex. : 93200" data-label="Code postal"></div>
           <input type="text" name="_honey" class="form_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button type="submit" class="button is-black">Être rappelé <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button type="submit" class="button is-black is-large">Être rappelé <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
           <p class="form_status" data-form-status>Gratuit et sans engagement.</p>
         </form>
       </div></div>
@@ -252,7 +261,7 @@
         <div><h3>Contact</h3><ul><li><a href="tel:+33100000000">01 00 00 00 00</a></li><li><a href="https://wa.me/33600000000" target="_blank" rel="noopener">WhatsApp</a></li><li>7 jours sur 7</li></ul></div>
       </div>
       <div class="footer_bottom">
-        <span>© 2026 Ze Épaviste IDF · [Raison sociale] · [RCS / SIRET à compléter]</span>
+        <span>© 2026 Ze Épaviste IDF · AUTO AND CO · RCS Créteil 989 480 546 · Centre VHU agréé n° PR9100012D</span>
         <span><a href="mentions-legales.html">Mentions légales</a></span>
         <span style="flex-basis:100%">Entreprise privée, sans lien avec l'administration ni un service public. Enlèvement gratuit, aucune démarche administrative facturée. Photos : Unsplash.</span>
       </div>
