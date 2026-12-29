@@ -24,3 +24,4 @@
 
 ## Journal
 - 28/12 : création du site (v1).
+- 29/12 : dépôt GitHub mohamedscaler/ze-epaviste-idf créé (via Composio) + GitHub Pages activé (branche main, racine). NOTES.md exclu du site (_config.yml).
