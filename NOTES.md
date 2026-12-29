@@ -27,3 +27,4 @@
 - 29/12 : dépôt GitHub mohamedscaler/ze-epaviste-idf créé (via Composio) + GitHub Pages activé (branche main, racine). NOTES.md exclu du site (_config.yml).
 - 29/12 : menu qui passait sur 2 lignes vers 1200 px corrigé (nowrap, menu masqué sous 1100 px).
 - 29/12 : logo SVG (emblème dépanneuse sur carré jaune + « ZE ÉPAVISTE / ÎLE-DE-FRANCE ») dans le menu et le pied de page ; favicon.svg = emblème seul.
+- 29/12 : logo v2 inspiré de la structure du logo epavisteidf-pro.fr (pastille ronde + nom en italique gras + suffixe coloré), à nos couleurs : pastille jaune, « Ze Épaviste » blanc + « IDF » jaune.

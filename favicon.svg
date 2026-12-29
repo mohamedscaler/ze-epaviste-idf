@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
-      <rect width="56" height="56" rx="10" fill="#ffc400"/>
-      <path d="M10 31 L21 14" stroke="#111" stroke-width="4" stroke-linecap="round"/>
-      <path d="M21 14 V22" stroke="#111" stroke-width="2.2" stroke-linecap="round"/>
-      <path d="M21 22 a3 3 0 1 1 -3 3" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round"/>
-      <rect x="6" y="31" width="27" height="6" rx="1.5" fill="#111"/>
-      <path d="M32 37 V22 h9.5 l6.5 7.5 V37 z" fill="#111"/>
-      <path d="M35 25 h5.2 l3.6 4.2 H35 z" fill="#ffc400"/>
-      <circle cx="14" cy="40" r="5" fill="#111"/><circle cx="14" cy="40" r="1.8" fill="#ffc400"/>
-      <circle cx="40" cy="40" r="5" fill="#111"/><circle cx="40" cy="40" r="1.8" fill="#ffc400"/>
+      <circle cx="28" cy="28" r="28" fill="#ffc400"/>
+      <path d="M11 32 L21 16" stroke="#111" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M21 16 V23" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+      <path d="M21 23 a2.6 2.6 0 1 1 -2.6 2.6" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+      <rect x="8" y="32" width="25" height="5.5" rx="1.5" fill="#111"/>
+      <path d="M32 37.5 V24 h8.5 l6 7 V37.5 z" fill="#111"/>
+      <path d="M35 27 h4.6 l3.2 3.8 H35 z" fill="#ffc400"/>
+      <circle cx="15" cy="40" r="4.4" fill="#111"/><circle cx="15" cy="40" r="1.6" fill="#ffc400"/>
+      <circle cx="39" cy="40" r="4.4" fill="#111"/><circle cx="39" cy="40" r="1.6" fill="#ffc400"/>
 </svg>
